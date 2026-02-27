@@ -35,16 +35,8 @@ I'm currently looking for **junior positions or internships** where I can grow a
 **UI/UX design** — I come from illustration, so visual polish matters to me
 **Indie game development** in my spare time
 
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=DiegoAlcazar94&show_icons=true&theme=tokyonight&hide_border=true" width="48%"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DiegoAlcazar94&layout=compact&theme=tokyonight&hide_border=true" width="40%"/>
-</p>
-
 <p align="left">
   <a href="https://www.linkedin.com/in/diego-alc%C3%A1zar/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
 </p>
-
-docs: add profile README
