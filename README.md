@@ -1,7 +1,7 @@
 <h1 align="center">Hey, I'm Diego Alcázar</h1>
 
 <p align="center">
-  <img src="https://media.licdn.com/dms/image/v2/D4D03AQFctqoSTxdIpA/profile-displayphoto-scale_400_400/B4DaHuw1MLHYAg-/0/1795007141649?e=1798070400&v=beta&t=8NuDtIaZNSGCfTowG77Tv7wg6xOhfO4wXsTSF-LbfRY" width="120" style="border-radius: 50%;" alt="Diego Alcázar"/>
+  <img src="[https://media.licdn.com/dms/image/v2/D4D03AQFctqoSTxdIpA/profile-displayphoto-scale_400_400/B4DaHuw1MLHYAg-/0/1795007141649?e=1798070400&v=beta&t=8NuDtIaZNSGCfTowG77Tv7wg6xOhfO4wXsTSF-LbfRY](https://media.licdn.com/dms/image/v2/D4D03AQFctqoSTxdIpA/profile-displayphoto-scale_400_400/B4DaHuw1MLHYAg-/0/1795007141649?e=1799884800&v=beta&t=uOwMc_kEon4Fy7Q4Bu6A5rotlg1eF0Qb9MbV0MWushE)" width="120" style="border-radius: 50%;" alt="Diego Alcázar"/>
 </p>
 
 <p align="center">
